@@ -15,6 +15,8 @@
       <sourceFolder url="file://$MODULE_DIR$/src/Sort/PiorityQueue" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/src/Midterm" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/src/Graph" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Shortest" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/MST" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
