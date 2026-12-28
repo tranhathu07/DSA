@@ -1,4 +1,6 @@
-static class QueueLinked<T> {
+import java.util.NoSuchElementException;
+
+class QueueLinked<T> {
     private Node<T> front;
     private Node<T> back;
 
@@ -41,7 +43,7 @@ static class QueueLinked<T> {
 
 
 }
-static class QueueArray<T>{
+class QueueArray<T>{
     private T[] lst = (T[]) new Object[10];
     private int N = 0;
     int front = 0;
@@ -76,13 +78,18 @@ static class QueueArray<T>{
         }
         return item;
     }
+    public int size(){
+        return N;
+    }
 
 }
-public static void main(String[] args) {
-    QueueArray<String> s = new QueueArray<String>();
-    s.enqueue("It");
-    s.enqueue("is");
-    System.out.println(s.dequeue());
-    System.out.println(s.dequeue());
+public class Queue {
+    public static void main(String[] args) {
+        QueueArray<String> s = new QueueArray<String>();
+        s.enqueue("It");
+        s.enqueue("is");
+        System.out.println(s.dequeue());
+        System.out.println(s.dequeue());
 
+    }
 }
