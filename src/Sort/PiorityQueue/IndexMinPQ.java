@@ -1,4 +1,4 @@
-import java.util.*
+import java.util.*;
 public class IndexMinPQ<Key extends Comparable<Key>>{
     private int maxN;
     private int n;
@@ -62,7 +62,7 @@ public class IndexMinPQ<Key extends Comparable<Key>>{
         qp[pq[j]] = j;
     }
     private void swim(int k){
-        while(k>1 && greater(k/2,k){
+        while(k>1 && greater(k/2,k)){
             exch(k,k/2);
             k/=2;
         }
